@@ -1,0 +1,208 @@
+*{font-family: "Inter", sans-serif; }
+  *{margin: 0;padding: 0;}
+  ul{list-style: none;}
+  :root {
+    --spa-gold: #C69D4B;
+    --spa-brown: #AA968A;
+    --spa-dark: #6E6A6F;
+    --spa-grey: #B1B1B1;
+    --spa-purple: #6C698D;
+    --spa-blue: #7CB1C4;
+  }
+h2{text-transform:unset !important;}
+.header__logo,
+.header__main-menu {display:none !important;;}
+.header--desktop .header__container{min-height:50px }
+
+body{padding: 0 0 300px 0}
+/*font*/
+header h1{font-size: 14px;font-weight: normal; letter-spacing: 0.2em; margin: 0}
+.nav-personal-care ul li a{color: #fff}
+.nav-personal-care ul li a h2{font-size: 16px; line-height: 0; font-weight: normal; padding: 0; margin: 0; letter-spacing: 0; width: max-content}
+/*****/
+
+header{text-align: center; margin:20px auto}
+nav.nav-spa a{display: inline-block;font-size: 16px;  line-height: 32px; text-align: center; color: black; margin-left: 4px;  text-decoration: none;  padding: 0 32px;}
+nav.nav-spa a{color:  var(--spa-gold) !important}
+nav.nav-spa a.current { background: var(--spa-gold) !important; color: #fff !important; }
+.bg-gold{width: 100%; height: 40px; background:var(--spa-gold);}
+
+.content {display: none; }
+.content:target{display: block;}
+
+.logo-spa{background: url(https://img.shoplineapp.com/media/image_clips/660ac110a2c6d9001a558bf4/original.png?1711980816) no-repeat center center; width: 100%; height: 60px; background-size: contain; display: block; margin: 0 auto}
+
+.nav-personal-care{ display: inline-flex; width: max-content; }
+.nav-personal-care ul{display: inline-flex;}
+.nav-personal-care ul li{margin: 0 11px;width: max-content; }
+.nav-personal-care ul li a{text-decoration: none;}
+.nav-personal-care ul li a h2{height: 40px; line-height: 40px}
+.nav-personal-care{ padding: 0 10px }
+.nav-personal-care.product{background:var(--spa-gold); }
+.nav-personal-care.product a{color:#fff !important;  }
+.nav-personal-care.feature a{color:var(--spa-brown) !important; }
+.nav-personal-care.feature{width: max-content}
+
+.nav-personal-care ul {position: relative;}
+.nav-personal-care ul:after {content: ""; width: 1px; height: 20px; position: absolute; right: -1px; top: 10px; background: #fff; opacity: 0.3}
+
+.nav-personal-care ul:last-child:after{content: none;}
+.panel-scroll{overflow-x: scroll;}
+
+
+
+.img-personal-care{background: url(https://img.shoplineapp.com/media/image_clips/660abda8031dc70023eacb4c/original.png?1711979943) no-repeat center center; background-size:cover; width: 100%; height: 230px; display: flex; justify-content: center;align-items: center; position: relative; }
+.img-box-set{background: url(https://img.shoplineapp.com/media/image_clips/660abda7ec8e7f001197af46/original.png?1711979943) no-repeat center center; background-size:cover; width: 100%; height: 100px; display: flex; justify-content: center;align-items: center; position: relative; margin: 40px 0 0 0 }
+
+.img-personal-care h3{ font-size:16px; font-weight: 200; letter-spacing: 0.9em ; color: #fff;}
+.img-personal-care h3.english{letter-spacing: 0;  font-style: italic;}
+
+.img-personal-care h4{position: absolute; bottom:-5px;color:#fff;font-weight: 100; letter-spacing: 0.3em; font-size: 26px; font-style: italic; margin: 0}
+.img-box-set h3{ position: absolute; bottom:-5px;color:#fff;font-weight: 100; letter-spacing: 0.3em; font-size: 24 px; font-style: italic;}
+.img-box-set h4{font-size:22px; font-weight: 200; letter-spacing: 0.2em ; color: #fff;font-style: italic;}
+
+ul.spa-product{list-style: none; display: flex; color: var(--spa-gold); position: absolute; left: 0;
+bottom:-20px;font-style: italic; justify-content: space-around; align-items: center; width: 100%;font-size:15px;font-weight: 300;letter-spacing: -0.05em;  }
+
+.list-hot-item{ display: grid;
+    grid-template-rows: auto; /* rows */
+    grid-template-columns: auto auto auto auto; /* columns */
+   gap: 18px; margin: 0 20px}
+.list-hot-item li{width: auto}
+.list-hot-item li h3{font-size: 16px; font-weight: 600; margin: 0; padding: 0; line-height: normal;}
+.list-hot-item li h4{font-size: 14px; font-weight: 400; margin: 0; padding: 0; line-height: normal;}
+.list-hot-item li h5{font-size: 15px; font-weight: 500; color:var(--spa-grey); margin: 0; padding: 0; line-height: normal;}
+.list-hot-item li.blue h4{color:  var(--spa-blue);}
+.list-hot-item li.gold h4{color:  var(--spa-gold);}
+.list-hot-item li.blue a{background: var(--spa-blue) !important; color: #fff !important; display: block; width: 140px; text-align: center; text-decoration: none; line-height: 40px; margin: 5px 0 }
+.list-hot-item li.gold a{background: var(--spa-gold) !important;color: #fff !important; display: block; width: 140px; text-align: center; text-decoration: none; line-height: 40px; margin: 5px 0 }
+.list-hot-item li.blue a,
+.list-hot-item li.gold a{font-size: 18px}
+
+
+.hot-item{margin: 20px 0px}
+.hot-item h2{font-size: 20px; color:var(--spa-gold); margin: 0 10px; padding: 0 }
+
+
+.hot-item-1{background: url(https://img.shoplineapp.com/media/image_clips/660abda7c71b4500119c84c8/original.png?1711979943) no-repeat center center; width: 150px; height: 170px; display: block; background-size: contain;}
+.hot-item-2{background: url(https://img.shoplineapp.com/media/image_clips/660abda7a2c6d9001d555b90/original.png?1711979943) no-repeat center center; width: 150px; height: 170px; display: block; background-size: contain;}
+.hot-item-3{background: url(https://img.shoplineapp.com/media/image_clips/660abda7f72e29000ea0fe77/original.png?1711979943) no-repeat center center; width: 150px; height: 170px; display: block; background-size: contain;}
+.hot-item-4{background: url(https://img.shoplineapp.com/media/image_clips/660abda7e11d3244b820ab88/original.png?1711979943) no-repeat center center; width: 150px; height: 170px; display: block; background-size: contain;}
+
+
+.section-content{margin: 0 20px}
+.section-content h2{font-size: 22px; color:var(--spa-gold); margin: 0; padding: 0 }
+.section-content p{font-size: 15px; color:var(--spa-dark); margin: 0 0 20px 0 }
+ul.list-benefit{list-style: disc; list-style-position: inside ;color:#000; font-size: 14px; line-height: 24px }
+.section-content h3 {font-weight: 300; letter-spacing: 0.2em; font-size: 20px; font-style: italic;color:var(--spa-gold); margin: 0; padding: 0 }
+
+.section-content.box-gold{border: 1px solid var(--spa-gold); padding: 10px 20px}
+.section-content.box-blank{border: 1px solid #fff; padding: 10px 20px}
+
+.recommend{margin: 90px 20px}
+.recommend h2{font-size: 30px; text-align: center;}
+.list-recommend{background: #fff; }
+.list-recommend li{margin: 9px 0; padding: 15px;border-radius: 12px; font-size: 15px}
+.list-recommend li.recommend:after{content: "��烐��綫�㵽蝯行�见��"; color:var(--spa-gold); display: flex;}
+.list-recommend li.recommend-eng:after{content: "Highly recommend"; color:var(--spa-gold); display: flex;}
+
+
+
+.list-recommend li{
+-webkit-box-shadow: 0px 0px 10px 5px rgba(217,217,217,0.42);
+-moz-box-shadow: 0px 0px 10px 5px rgba(217,217,217,0.42);
+box-shadow: 0px 0px 10px 5px rgba(217,217,217,0.42);
+}
+.list-recommend li:nth-child(1),
+.list-recommend li:nth-child(5){border: 1px solid var(--spa-gold);}
+
+a.btn-product{background: var(--spa-gold);color: #fff !important; display: block; width: 100%; text-align: center; text-decoration: none; line-height: 50px; height: 50px; margin: 10px auto; font-size: 20px }
+.section-dead-sea{display: grid;
+    grid-template-rows: auto; /* rows */
+    grid-template-columns: auto auto; /* columns */
+   gap: 1px; margin: 20px 0}
+.img-dead-sea-salt{background: url(https://img.shoplineapp.com/media/image_clips/660aca80579cdc001de5b516/original.png?1711983231) no-repeat center center; background-size: cover; width: 100%; height: 290px; display: flex; justify-content: center; align-items: center; flex-direction: column;}
+.img-dead-sea-mud{background: url(https://img.shoplineapp.com/media/image_clips/660aca80e88332000e0771d2/original.png?1711983231) no-repeat center center; background-size: cover; width: 100%; height: 290px;  display: flex; justify-content: center; align-items: center; flex-direction: column;}
+
+.section-dead-sea h2{display: flex; margin: 0 ; padding: 0; font-size: 20px}
+.section-dead-sea h3{display: flex; margin: 0 ; padding: 0; font-size: 18px}
+.section-dead-sea{color: #fff; font-size: 20px; position: relative;}
+
+.img-skin-care{background: url(https://img.shoplineapp.com/media/image_clips/66119850f72ea600234a3988/original.png?1712429135) no-repeat; background-size: cover; width: auto; height: 118px; display: block; margin: 20px}
+.hot-item-1,
+.hot-item-2,
+.hot-item-3,
+.hot-item-4{position: relative;}
+
+.img-box-set a{position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block;}
+.hot-item-1 a,
+.hot-item-2 a,
+.hot-item-3 a,
+.hot-item-4 a{position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; opacity:0}
+
+
+
+@media screen and (min-width: 1200px) {
+  nav.header{display:none;}
+  .panel-scroll{overflow: hidden;}
+  .img-skin-care{display: none;}
+  .bg-gold{height: 50px}
+  nav{max-width: 1200px; margin: 0 auto}
+  nav.nav-spa a{font-size: 16px}
+  .nav-personal-care{width: 1200px; margin: 0 auto}
+  .img-box-set,
+  .hot-item,
+  .section-content{max-width: 1200px; margin:60px auto}
+  .content-grid{max-width: 1200px; margin: 0 auto}
+  .content-grid .section-content{max-width: 1200px; margin:0 auto}
+
+  .img-personal-care{height: 270px}
+
+  .nav-personal-care{height: 50px; line-height: 50px; display: flex; margin: 0 auto}
+  .nav-personal-care ul li{ width: auto;}
+  .nav-personal-care ul li a h2{font-size: 15px; line-height: 50px }
+  .nav-personal-care.feature{width:1200px}
+
+  .list-hot-item li h3{font-size: 18px}
+  .list-hot-item li h4{font-size: 16px}
+  .list-hot-item li h5{font-size: 17px}
+  .list-hot-item li.blue a{ font-size: 20px}
+  .list-hot-item li.gold a{ font-size: 20px }
+
+  ul.spa-product{bottom: -30px; font-size: 20px}
+
+  .hot-item-1{ width: 150px; height: 300px; display: block; background-size: cover;}
+  .hot-item-2{ width: 150px; height: 300px; display: block; background-size: cover;}
+  .hot-item-3{ width: 150px; height: 300px; display: block; background-size: cover;}
+  .hot-item-4{ width: 150px; height: 300px; display: block; background-size: cover;}
+
+  .content-grid{ display: grid;
+    grid-template-rows: auto; /* rows */
+    grid-template-columns: auto auto; /* columns */
+   gap: 18px;}
+
+   .nav-personal-care ul:after {content: ""; width: 1px; height: 22px; top: 15px; right: -1px }
+   .list-benefit{font-size: 17px; line-height: 30px }
+   .section-content.box-gold,
+   .section-content.box-blank{padding: 20px}
+   .img-personal-care h3{font-size: 22px}
+
+   .list-recommend li{font-size: 18px}
+
+   .img-dead-sea-salt,
+   .img-dead-sea-mud{background-size: cover;}
+
+   a.btn-product{width: 60%}
+
+   .list-group{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr;   gap: 18px; margin: 0 20px}
+   .list-group div{align-content:space-between; display: grid;}
+
+
+
+
+
+
+}
